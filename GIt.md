@@ -1,4 +1,5 @@
-git clone <your repository url .git>
+####1.
+`git clone your repository url .git`
 
 2.Create branch
 
