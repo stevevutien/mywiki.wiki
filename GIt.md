@@ -1,40 +1,45 @@
 ####1.
 `git clone your repository url .git`
 
-2.Create branch
+####2.Create branch
 
-git branch <name of branch>
+`git branch <name of branch>`  
+
 or
 
-git checkout -b <new-branch> <existing-branch>
+`git checkout -b <new-branch> <existing-branch>`  
 
-git push origin hung
+####3. ****  
 
-3.Switch to your branch
 
-git checkout hung
+####4.Switch to your branch
 
-/check out meaning : switch/
+`git checkout hung`  
 
-4.Add folder to git 
+*/check out meaning : switch/  
 
-git add app/design/frontend/apres/
 
-5.Add file to tracking
+####5.Add folder to git 
 
-git add file.phtml
+`git add app/design/frontend/apres/`
 
-6.Git commit :
+####6.Add file to tracking
 
-git commit -m "add file"
+`git add file.phtml`
 
-7.push to remote
+####7.Git commit :
 
-git push origin <branch name> 
+`git commit -m "add file"`
 
-8.git checkout master
+####8.push to remote
 
-9.git merge <branch name>
+`git push origin <branch name>`  
+
+``git push origin hung`  
+
+`git checkout master`
+
+####9.git merge <branch name>
 
 10.
 
